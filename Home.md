@@ -13,7 +13,7 @@ Laboratory Exercise 02 - _Skipped_
 
 ***
 
-Laboratory Exercise 03 - **COMPLETED** - Sorta (Lab03)
+Laboratory Exercise 03 - **COMPLETED** (Lab03) _Sorta_
 
 ***
 
