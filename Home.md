@@ -21,6 +21,9 @@ Laboratory Exercise 04 - **COMPLETED** (Lab04)
 
 ***
 
+Laboratory Exercise 05 - **COMPLETED** (Lab05) TODO:Bug fix
+
+***
 
 For any information, feel free to contact me:
 [konstantin.b@live.com](mailto:konstantin.b@live.com)
