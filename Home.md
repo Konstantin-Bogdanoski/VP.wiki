@@ -10,10 +10,19 @@ In this repository I will be uploading my solutions (`source codes`) of laborato
 * ☑️ Laboratory Exercise 04
 * ☑️ Laboratory Exercise 05
 
-### Exams
-* ☑️ Airports 
-* ☑️ F1Race
-* ❌ Busses
+### EXAMS
+<table>
+<thead><th>Partial Exam 1</th><th>Partial Exam 2</th></thead>
+<tr>
+     <td>
+     ☑️ Airports<br>
+     ☑️ F1Race<br>
+     ❌ Busses 
+     </td>
+     <td></td>
+</tr>
+</table>
+
 
 For any information, feel free to contact me:
 [konstantin.b@live.com](mailto:konstantin.b@live.com)
