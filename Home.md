@@ -17,7 +17,8 @@ In this repository I will be uploading my solutions (`source codes`) of laborato
      <td>
      ☑️ Airports<br>
      ☑️ F1Race<br>
-     ❌ Busses 
+     ❌ Busses<br>
+     ✔️ Rent-A-Car (Solved during exam)
      </td>
      <td></td>
 </tr>
