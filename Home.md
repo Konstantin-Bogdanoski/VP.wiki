@@ -12,7 +12,7 @@ In this repository I will be uploading my solutions (`source codes`) of laborato
 
 ### EXAMS
 <table>
-<thead><th>Partial Exam 1</th><th>Partial Exam 2</th></thead>
+<thead><th>Partial Exam 1</th></thead>
 <tr>
      <td>
      ☑️ Airports<br>
@@ -20,7 +20,6 @@ In this repository I will be uploading my solutions (`source codes`) of laborato
      ❌ Busses<br>
      ✔️ Rent-A-Car (Solved during exam)
      </td>
-     <td></td>
 </tr>
 </table>
 
