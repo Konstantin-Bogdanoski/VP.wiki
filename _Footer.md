@@ -5,5 +5,5 @@
 
 _to get the fastest response, contact me on my e-mail_
 
-[E-mail](mailto:konstantin.b@live.com?subject=EiMT_Repository) |
+[E-mail](mailto:konstantin.b@live.com?subject=VP_Repository) |
 [LinkedIn](https://www.linkedin.com/in/konstantin-bogdanoski/)
